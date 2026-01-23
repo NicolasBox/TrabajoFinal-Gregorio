@@ -186,3 +186,82 @@ button:hover {
     font-style: italic;
     color: #aaa;
 }
+
+.content-box {
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+.content-box h1{font-size: 3.5em;},
+.content-box h2,
+.content-box h3 {
+    color: #ffffff;
+    text-shadow: 2px 2px 6px #000;
+}
+
+.content-box p {
+    color: #dddddd;
+    font-size: 1.3em;
+    line-height: 1.6;
+}
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: rgba(0,0,0,0.65);
+    margin: 30px;
+    border-radius: 20px;
+}
+
+.hero h1 {
+    font-size: 2.5em;
+}
+
+.hero p {
+    font-size: 1.2em;
+}
+
+.pages-title {
+    font-size: 2.6em;
+    margin-bottom: 25px;
+    text-align: center;
+    color: #e0e0e0;
+    text-shadow: 2px 2px 6px #000;
+}
+
+.page-item {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: rgba(255,255,255,0.05);
+    border-left: 4px solid #bfbfbf;
+    border-radius: 10px;
+}
+
+.page-title {
+    font-size: 1.6em;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.page-subtitle {
+    color: #ccc;
+    font-size: 1.1em;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 8px;
+    color: #9ad;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.read-more:hover {
+    color: #fff;
+}
+
+.hero h1.home-title {
+    font-size: 3.5em;
+}

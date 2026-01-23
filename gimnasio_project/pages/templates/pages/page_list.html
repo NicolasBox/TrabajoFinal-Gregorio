@@ -1,20 +1,24 @@
 {% extends "core/base.html" %}
 
 {% block content %}
-<h2 class="pages-title">Páginas</h2>
+<div class="content-box">
 
-{% if pages %}
-    {% for page in pages %}
-        <div class="page-item">
-            <h3>{{ page.title }}</h3>
-            <p>{{ page.subtitle }}</p>
+    <h2 class="pages-title">Páginas</h2>
 
-            <a href="{% url 'pages:detail' page.pk %}">
-                Leer más
-            </a>
-        </div>
-    {% endfor %}
-{% else %}
-    <p class="clase-empty">No hay páginas aún.</p>
-{% endif %}
+    {% if pages %}
+        {% for page in pages %}
+            <div class="page-item">
+                <h3 class="page-title">{{ page.title }}</h3>
+                <p class="page-subtitle">{{ page.subtitle }}</p>
+
+                <a class="read-more" href="{% url 'pages:detail' page.pk %}">
+                    Leer más →
+                </a>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p class="clase-empty">No hay páginas aún.</p>
+    {% endif %}
+
+</div>
 {% endblock %}
