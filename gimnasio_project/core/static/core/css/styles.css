@@ -1,0 +1,188 @@
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-image: url("../gimnasio/gimnasio.jpg");
+    background-size: cover;
+    background-position: center 20%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #dcdcdc; 
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    min-height: 100%;
+}
+
+
+header {
+    background-color: rgba(0, 0, 0, 0.7); 
+    padding: 20px;
+    text-align: center;
+    color: #e0e0e0; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 3px #000; 
+}
+
+
+header nav a {
+    color: #c0c0c0; 
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: #ffffff; 
+}
+
+
+header form {
+    margin-top: 15px;
+}
+
+header form input[type="text"] {
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+header form button {
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: #444; 
+    color: #dcdcdc;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+header form button:hover {
+    background-color: #666;
+}
+
+
+main {
+    padding: 20px;
+    color: #f0f0f0;
+}
+
+
+table, form {
+    background-color: rgba(0,0,0,0.6);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+input, select, textarea {
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 7px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #555;
+    color: #eee;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #777;
+}
+
+.search-input {
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    background-color: rgba(255,255,255,0.1);
+    color: #eee;
+    font-size: 1em;
+    width: 200px;
+}
+
+.search-input::placeholder {
+    color: #ccc;
+}
+.search-button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #444;
+    color: #eee;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    
+}
+.search-button:hover {
+    background-color: #666;
+    transform: scale(1.05);
+}
+
+.search-input:focus {
+    background-color: rgba(255,255,255,0.2);
+    outline: none;
+    box-shadow: 0 0 5px rgba(255,255,255,0.3);
+    transition: 0.3s;
+}
+
+
+.clases-title {
+    font-size: 2.4em;              
+    color: #e0e0e0;                
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 6px #000;
+}
+
+
+.clases-list {
+    list-style: none;
+    padding: 0;
+    max-width: 700px;
+    background-color: rgba(0,0,0,0.6);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+
+.clase-item {
+    font-size: 1.3em;              
+    color: #dcdcdc;
+    margin-bottom: 12px;
+    padding: 10px;
+    border-left: 4px solid #bfbfbf;
+    background-color: rgba(255,255,255,0.05);
+    border-radius: 8px;
+}
+
+
+.clase-nombre {
+    font-weight: bold;
+    color: #f0f0f0;
+}
+
+
+.clase-entrenador {
+    color: #cfcfcf;
+}
+
+.clase-empty {
+    font-style: italic;
+    color: #aaa;
+}
