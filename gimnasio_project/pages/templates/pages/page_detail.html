@@ -1,0 +1,14 @@
+{% extends "core/base.html" %}
+
+{% block content %}
+<h2>{{ page.title }}</h2>
+<h4>{{ page.subtitle }}</h4>
+
+{% if page.image %}
+    <img src="{{ page.image.url }}" alt="{{ page.title }}" width="400">
+{% endif %}
+
+<p>{{ page.content }}</p>
+
+<a href="{% url 'pages:list' %}">Volver</a>
+{% endblock %}

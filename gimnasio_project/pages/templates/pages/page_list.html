@@ -1,0 +1,22 @@
+{% extends "core/base.html" %}
+
+{% block content %}
+<h2>Páginas</h2>
+
+{% if pages %}
+    <ul>
+        {% for page in pages %}
+            <li>
+                <h3>{{ page.title }}</h3>
+                <p>{{ page.subtitle }}</p>
+
+                <a href="{% url 'pages:detail' page.pk %}">
+                    Leer más
+                </a>
+            </li>
+        {% endfor %}
+    </ul>
+{% else %}
+    <p>No hay páginas aún.</p>
+{% endif %}
+{% endblock %}
