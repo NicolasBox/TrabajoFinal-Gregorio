@@ -1,10 +1,10 @@
 from django.urls import path
-from .views import PageListView, PageDetailView
+from .views import PageListView, PageDetailView,  PageDeleteView
 
 app_name = "pages"
 
 urlpatterns = [
     path("", PageListView.as_view(), name="list"),
     path("<int:pk>/", PageDetailView.as_view(), name="detail"),
+    path("<int:pk>/delete/", PageDeleteView.as_view(), name="delete"),
 ]
-    

@@ -1,4 +1,6 @@
-from django.views.generic import ListView, DetailView
+from django.views.generic import ListView, DetailView, DeleteView
+from django.urls import reverse_lazy
+from django.contrib.auth.mixins import LoginRequiredMixin, UserPassesTestMixin
 from .models import Page
 
 
@@ -11,3 +13,12 @@ class PageListView(ListView):
 class PageDetailView(DetailView):
     model = Page
     template_name = "pages/page_detail.html"
+
+class PageDeleteView(LoginRequiredMixin, UserPassesTestMixin, DeleteView):
+    model = Page
+    template_name = "pages/page_confirm_delete.html"
+    success_url = reverse_lazy("pages:list")
+
+    def test_func(self):
+        page = self.get_object()
+        return self.request.user == page.author

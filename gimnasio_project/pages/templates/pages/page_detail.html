@@ -1,14 +1,29 @@
 {% extends "core/base.html" %}
 
 {% block content %}
-<h2>{{ page.title }}</h2>
-<h4>{{ page.subtitle }}</h4>
+<div class="page-detail-box">
 
-{% if page.image %}
-    <img src="{{ page.image.url }}" alt="{{ page.title }}" width="400">
+    <h1 class="page-detail-title">{{ page.title }}</h1>
+    <h3 class="page-detail-subtitle">{{ page.subtitle }}</h3>
+
+    {% if page.image %}
+        <div class="page-detail-image">
+            <img src="{{ page.image.url }}" alt="{{ page.title }}">
+        </div>
+    {% endif %}
+
+    <div class="page-detail-content">
+        <p>{{ page.content }}</p>
+    </div>
+
+    {% if user.is_authenticated and user == page.author %}
+    <a class="delete-button" href="{% url 'pages:delete' page.pk %}">
+        🗑 Eliminar página
+    </a>
 {% endif %}
 
-<p>{{ page.content }}</p>
 
-<a href="{% url 'pages:list' %}">Volver</a>
+    <a class="back-link" href="{% url 'pages:list' %}">← Volver</a>
+
+</div>
 {% endblock %}

@@ -1,0 +1,20 @@
+{% extends "core/base.html" %}
+
+{% block content %}
+<div class="content-box">
+
+    <h2>¿Eliminar página?</h2>
+
+    <p>
+        ¿Estás seguro que querés eliminar
+        <strong>"{{ object.title }}"</strong>?
+    </p>
+
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit">Sí, eliminar</button>
+        <a href="{% url 'pages:detail' object.pk %}">Cancelar</a>
+    </form>
+
+</div>
+{% endblock %}
