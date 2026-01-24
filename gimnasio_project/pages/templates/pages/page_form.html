@@ -1,0 +1,20 @@
+{% extends "core/base.html" %}
+
+{% block title %}Editar página{% endblock %}
+
+{% block content %}
+<div class="content-box">
+
+    <h1>Editar página</h1>
+
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit" class="edit-button">Guardar cambios</button>
+        <a href="{% url 'pages:list' %}" class="read-more">Cancelar</a>
+    </form>
+
+</div>
+{% endblock %}

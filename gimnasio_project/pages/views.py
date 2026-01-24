@@ -19,12 +19,13 @@ class PageUpdateView(LoginRequiredMixin, UserPassesTestMixin, UpdateView):
     model = Page
     fields = ["title", "subtitle", "content", "image"]
     template_name = "pages/page_form.html"
-    success_url = reverse_lazy("pages:list")
 
     def test_func(self):
         page = self.get_object()
         return self.request.user == page.author
-
+    
+    def get_success_url(self):
+        return reverse_lazy("pages:detail", kwargs={"pk": self.object.pk})
 
 class PageDeleteView(LoginRequiredMixin, UserPassesTestMixin, DeleteView):
     model = Page
