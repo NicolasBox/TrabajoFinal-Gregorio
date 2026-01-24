@@ -24,6 +24,7 @@ urlpatterns = [
     path("", include("core.urls")),
     path("pages/", include("pages.urls")),
     path("accounts/", include("accounts.urls")),
+    path("mensajes/", include("messenger.urls")),
 ]
 
 if settings.DEBUG:

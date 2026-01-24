@@ -1,0 +1,21 @@
+{% extends "core/base.html" %}
+
+{% block content %}
+<div class="content-box">
+    <h2>📩 Mensajes recibidos</h2>
+
+    {% if messages %}
+        {% for message in messages %}
+            <div class="page-item">
+                <strong>De:</strong> {{ message.sender }}<br>
+                <strong>Asunto:</strong> {{ message.subject }}<br>
+                <p>{{ message.body }}</p>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>No tenés mensajes aún.</p>
+    {% endif %}
+
+    <a href="{% url 'messenger:new' %}" class="read-more">Enviar mensaje</a>
+</div>
+{% endblock %}

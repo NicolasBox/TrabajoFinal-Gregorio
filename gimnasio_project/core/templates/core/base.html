@@ -11,13 +11,15 @@
 <header>
     <h1>Gimnasio</h1>
 
-    <nav>
+    <nav class="navbar">
         <a href="{% url 'home' %}">Home</a>
         <a href="{% url 'about' %}">About</a>
         <a href="{% url 'pages:list' %}">Pages</a>
 
         {% if user.is_authenticated %}
             <span>Hola {{ user.username }}</span>
+
+            <a href="{% url 'messenger:inbox' %}">Mensajes</a> 
 
             <form action="{% url 'accounts:logout' %}" method="post">
                 {% csrf_token %}
@@ -26,6 +28,7 @@
         {% else %}
             <a href="{% url 'accounts:login' %}">Login</a>
         {% endif %}
+
     </nav>
 </header>
 
