@@ -8,14 +8,22 @@
         {% for message in messages %}
             <div class="page-item">
                 <strong>De:</strong> {{ message.sender }}<br>
-                <strong>Asunto:</strong> {{ message.subject }}<br>
-                <p>{{ message.body }}</p>
+
+                <p>
+                    {{ message.content|truncatechars:80 }}
+                </p>
+
+                <small>
+                    {{ message.created_at|date:"d/m/Y H:i" }}
+                </small>
             </div>
         {% endfor %}
     {% else %}
         <p>No tenés mensajes aún.</p>
     {% endif %}
 
-    <a href="{% url 'messenger:new' %}" class="read-more">Enviar mensaje</a>
+    <a href="{% url 'messenger:new' %}" class="read-more">
+        Enviar mensaje
+    </a>
 </div>
 {% endblock %}

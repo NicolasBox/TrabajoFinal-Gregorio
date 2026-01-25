@@ -1,0 +1,21 @@
+{% extends "core/base.html" %}
+
+{% block title %}Mensaje{% endblock %}
+
+{% block content %}
+<div class="content-box">
+
+    <h2>Mensaje de {{ message.sender.username }}</h2>
+
+    <p><strong>Fecha:</strong> {{ message.created_at }}</p>
+
+    <hr>
+
+    <p>{{ message.content }}</p>
+
+    <a href="{% url 'messenger:inbox' %}" class="read-more">
+        Volver al inbox
+    </a>
+
+</div>
+{% endblock %}
